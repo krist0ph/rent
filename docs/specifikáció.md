@@ -1,5 +1,5 @@
 # Apex Rentals specifikáció
-
+ㅤ
 ## Felhasználói funkciók
 - Főoldal megtekintése
 - Autó adatainak megtekintése
