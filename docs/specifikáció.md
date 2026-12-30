@@ -1,6 +1,4 @@
-# Autóbérlés Online
-
-Online autóbérlő weboldal ahol egy Porsche 911 GT3 autó specifikációját lehet megtekinteni és bérlési igényt leadni.
+# Apex Rentals specifikáció
 
 ## Felhasználói funkciók
 - Főoldal megtekintése
